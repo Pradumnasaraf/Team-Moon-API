@@ -1,3 +1,12 @@
+## [1.4.2](https://github.com/Pradumnasaraf/Team-Moon-API/compare/v1.4.1...v1.4.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** drop pull_request_target from greetings, now blocked by GitHub ([#74](https://github.com/Pradumnasaraf/Team-Moon-API/issues/74)) ([f84704c](https://github.com/Pradumnasaraf/Team-Moon-API/commit/f84704c3ac2df6040b432a9098e32ef89b431990))
+
+
+
 ## [1.4.1](https://github.com/Pradumnasaraf/Team-Moon-API/compare/v1.4.0...v1.4.1) (2026-07-16)
 
 
