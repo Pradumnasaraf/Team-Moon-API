@@ -1,3 +1,12 @@
+## [1.4.3](https://github.com/Pradumnasaraf/Team-Moon-API/compare/v1.4.2...v1.4.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** patch glob and minimatch in api ([#75](https://github.com/Pradumnasaraf/Team-Moon-API/issues/75)) ([2143339](https://github.com/Pradumnasaraf/Team-Moon-API/commit/21433390233414e628b1abe7c6b91839b1b95eda))
+
+
+
 ## [1.4.2](https://github.com/Pradumnasaraf/Team-Moon-API/compare/v1.4.1...v1.4.2) (2026-12-04)
 
 
