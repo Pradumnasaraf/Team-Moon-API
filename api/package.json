@@ -34,7 +34,7 @@
     "**/flat-cache/flatted": "^3.4.2",
     "**/external-editor/tmp": "^0.2.6",
     "**/nodemon/minimatch": "^11.0.31",
-    "**/rimraf/glob": "^14.0.6",
+    "**/rimraf/glob": "^15.0.14",
     "**/rimraf/glob/minimatch": "^11.0.31"
   }
 }
